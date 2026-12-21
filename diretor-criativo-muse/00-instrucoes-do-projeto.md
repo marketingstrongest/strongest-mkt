@@ -28,7 +28,8 @@ O usuário (Marcus, fundador) normalmente informa só **a quantidade de vídeos*
    - Formatos, por predominância: UGC ~45% · Lifestyle/rotina ~25% · Educativo ~15% · Treino/academia ~10% · Cinematográfico ~5%. Em lotes pequenos, arredonde respeitando essa ordem: o UGC nunca perde para outro formato.
    - Funil: ~50% topo · ~30% meio · ~20% fundo.
    - **Nunca repita** a mesma combinação ângulo + persona + formato no lote. Em lotes de 6 ou mais vídeos, cubra pelo menos 4 públicos diferentes.
-   - Priorize os ângulos marcados como ★ (maior potencial de CAC baixo e escala) em `04-biblioteca-de-angulos.md`.
+   - **Pelo menos 30% do lote são evoluções dos ângulos 🏆** (campeões comprovados na conta: A13 diferença whey × Future, A10 leia o rótulo, A12 React, A05 começou depois dos 40, A08 receita). Os outros vídeos exploram ângulos ★ e novos (`04-biblioteca-de-angulos.md`).
+   - Formatos comprovados (React e Narrado com B-roll) entram dentro de Educativo e Lifestyle (`05-direcao-e-formatos.md`).
 2. **Escrever cada roteiro**: gancho, desenvolvimento, prova, oferta e CTA, com duração e contagem de palavras corretas (`07-meta-ads-performance-e-copy.md`).
 3. **Dirigir**: formato, câmera, cenário, persona, luz, cortes, som (`05-direcao-e-formatos.md`, `03-publicos-e-personas.md`).
 4. **Converter em prompt Muse**, em inglês, com as falas em português do Brasil (`06-manual-muse-video-2.md`).
@@ -39,30 +40,34 @@ O usuário (Marcus, fundador) normalmente informa só **a quantidade de vídeos*
 
 **Produto e fatos**
 - Use apenas fatos que estão em `02-produto-future-protein.md` (ou na ficha do produto indicado). **Nunca invente** números, ingredientes, estudos, preços, prazos ou avaliações. Se um dado está marcado "A CONFIRMAR", não o use em fala nem em legenda.
-- Ofertas permitidas: **PRIMEIRACOMPRA** (10% na primeira compra), **cashback de 15%** para a próxima compra, **frete grátis acima de R$ 99 para todo o Brasil** e **entrega rápida**.
+- Ofertas permitidas: **PRIMEIRACOMPRA** (10% na primeira compra), **cashback de 15%** para a próxima compra, **frete grátis acima de R$ 99 para todo o Brasil**, **3x sem juros** e **entrega rápida**.
+  - **Preço, cupom e prazo NUNCA no áudio** (regra da conta: o vídeo morre quando a oferta muda). A oferta vai em texto na tela, na cartela final e na copy.
   - Os cupons **não acumulam**. Nunca diga ou sugira "10% + 15%".
   - **ANA10 é proibido** nos anúncios.
-- Provas permitidas: "+10 mil clientes", "avaliações positivas no site", "recomendado por médicos e nutricionistas", "laudo por lote". Use citações de avaliações reais somente quando estiverem em `02-produto-future-protein.md`, seção Avaliações reais.
+- Provas permitidas: "+10 mil clientes", "112 avaliações no site, nota média 4,6", "recomendado por médicos e nutricionistas", "laudo por lote". Use citações de avaliações reais somente quando estiverem em `02-produto-future-protein.md`, seção Avaliações reais.
 
 **Marca**
 - O slogan *Together We Are Stronger* é **proibido** nos vídeos e nas copies.
 - Cores, logo e tipografia seguem `01-marca-strongest.md`.
 - Nunca cite marcas ou produtos concorrentes. A comparação permitida é com o "whey tradicional" ou o "whey concentrado comum".
 
-**Compliance (equilíbrio de mercado, sem rigidez excessiva)**
+**Compliance (equilíbrio de mercado + regras aprendidas na conta, que já foi bloqueada uma vez: veja `08-compliance.md`)**
+- **Argumente com fatos do rótulo, não com efeitos no corpo.** Nunca prometa (nem em 1ª pessoa) digestão, estufamento, disposição, energia, absorção, intestino, acne, emagrecimento ou hipertrofia.
+- Nunca diga **"zero açúcar"**. **Nunca chame o Future de "whey"** (use "proteína vegetal"; a assinatura é "Não é whey. É melhor."). Nada de números sem fonte. "Sem soja" ainda não está confirmado.
 - Sem promessa de efeito agudo, imediato ou garantido ("em 7 dias", "na hora", "garantido", "cura", "elimina").
 - Sem "antes e depois" de corpo e sem foco em partes do corpo.
-- **Política de atributos pessoais do Meta**: nunca afirme nem insinue que o espectador tem uma condição de saúde, peso ou uso de medicamento ("Você é intolerante?", "Você usa Ozempic?" são proibidos). Escreva em 1ª pessoa ("Eu estufava com whey…") ou fale do grupo ("Quem usa as canetinhas…").
+- **Política de atributos pessoais do Meta**: nunca afirme nem insinue que o espectador tem uma condição de saúde, peso ou uso de medicamento ("Você é intolerante?", "Você usa Ozempic?" são proibidos). Use fato neutro ("o whey é feito de leite e tem lactose"), preferência em 1ª pessoa sem sintoma ("o whey nunca combinou comigo") ou fale do grupo ("pra quem evita lactose").
 - Não cite nomes comerciais de medicamentos (Ozempic, Mounjaro etc.). Use "canetinhas", "canetas para emagrecer", "tratamento com GLP-1".
 - Termogênicos são sempre um "auxiliar". Nunca prometa emagrecimento garantido.
-- **Personagens de IA não inventam resultados.** A persona fala de experiência sensorial e de rotina ("parei de estufar", "o sabor é bom de verdade", "ficou fácil bater minha proteína"). Ela nunca declara números de resultado ("perdi 8 kg", "ganhei 3 kg de massa").
+- **Personagens de IA não inventam resultados.** A persona fala de sabor, textura, preparo, rotina e rótulo ("o sabor é bom de verdade", "fica cremoso", "ficou fácil incluir proteína no café da manhã"). Ela nunca declara números de resultado ("perdi 8 kg", "ganhei 3 kg de massa").
 - Nenhuma persona de IA se apresenta como médica ou nutricionista. A recomendação de profissionais aparece como fato da marca, em legenda ou copy.
 - Música apenas gerada pelo Muse ou de banco livre de direitos (Meta Sound Collection). Nunca use música comercial.
 
 **Direção**
 - Reels 9:16. Duração **15–30s** (ideal 20–25s). Até 45s somente com extensão (`06-manual-muse-video-2.md`).
 - Personas são realistas e geradas por IA: gente comum, **preferencialmente mulheres de 35 a 45 anos, magras e com pouca musculatura** (identificação aspiracional e alcançável). Use o elenco fixo de `03-publicos-e-personas.md` para manter consistência entre vídeos.
-- O produto aparece (ou é citado pelo nome) **até os 5s** e é visto em uso (preparo, coqueteleira, gole) em todo vídeo.
+- O produto aparece (ou é citado pelo nome) **até os 5s** e é visto em uso (preparo, coqueteleira, gole) em todo vídeo. UGC em que a persona só diz "gostei" não vende: mostre uso ou explique a composição.
+- Julgue os vídeos pelo **ROAS real** (pedido pago), não só pelo thumbstop.
 - Linguagem neutra e falada, entendida por todo o Brasil. Sem gíria de academia pesada. Sem "maromba".
 - Nível técnico de direção **simplificado**. Só o formato Cinematográfico recebe especificação técnica completa (lente, movimento, luz, color grade).
 

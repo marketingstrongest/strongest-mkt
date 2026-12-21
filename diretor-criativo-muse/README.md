@@ -43,14 +43,22 @@ Agente roteirista e diretor que cria lotes de vídeos para Reels (Meta Ads, Vend
 | Fundador (Q21) | Pode aparecer, com fotos dele como referência | A política da Meta proíbe usar a imagem de pessoa real **sem consentimento**; a sua própria imagem é permitida |
 | Legendas e logo | Feitos **na edição** (Edits ou CapCut), nunca pelo Muse | O Muse erra letras e pode escrever na tela instruções de meta |
 
+## O que a planilha de criativos mudou no agente
+
+- **Ângulos 🏆** (campeões da conta) viraram base obrigatória: pelo menos 30% de cada lote. São eles: diferença whey × Future (268 pedidos pagos), "Leu o rótulo do seu whey?", React corrigindo o mito da proteína vegetal (maior ROAS real, 2,53), "começou a treinar depois dos 40" e UGC de receita.
+- **Novos formatos**: React e Narrado com B-roll (`05-direcao`).
+- **Compliance mais rígido que "mercado"**, porque a conta já foi bloqueada: argumentar com fatos do rótulo, nunca com efeitos no corpo (digestão, estufamento, energia, intestino…); proibidos "zero açúcar", chamar o Future de "whey" e "você + problema de saúde".
+- **Preço, cupom e prazo fora do áudio**: entram só em texto na tela, cartela e copy, para o vídeo não morrer quando a oferta mudar.
+- **Métricas da conta** como referência: thumbstop ≥ 25%, CTR ≥ 2% e decisão pelo **ROAS real** (pedido pago na loja).
+
 ## Pendências (o agente funciona sem elas, mas fica melhor com elas)
 
-- [ ] **Fotos oficiais do pote**: estão no Drive; exige liberar drive.google.com na rede da sessão
+- [ ] **Fotos oficiais do pote**: a pasta do Drive pede login. Mude o compartilhamento para "Qualquer pessoa com o link" ou anexe as fotos direto no projeto do Claude
 - [ ] Preencher `PRODUCT_DESC` em `02-produto` (descrição do pote em inglês)
 - [x] Dose (32 g), doses (25), preço (R$ 179,90 em 3x) e tabela nutricional: incluídos
-- [x] 7 avaliações reais incluídas (dos prints). [ ] Buscar as demais direto no site (exige liberar strongest.com.br na rede da sessão)
-- [ ] **Referências de anúncios** (planilha do Tharick): exige liberar docs.google.com na rede da sessão
-- [ ] **Planilha de desempenho dos criativos** (Tharick): com ela eu calibro os ângulos e as metas de hook rate e CPA
+- [x] 11 avaliações reais incluídas (prints + site: 112 avaliações, 86% com 5★). O restante fica no widget Judge.me, que não abre daqui
+- [x] Planilha de criativos (Tharick): incorporada (campeões 🏆, métricas da conta, regras de compliance aprendidas)
+- [ ] Assistir aos vídeos campeões (links do Instagram na planilha) para calibrar ritmo e visual. Daqui só consegui ler as transcrições
 - [ ] Gerar as **fichas de personagem** das personas (no Muse Image 2) e as fotos do Marcus
 - [ ] Rodar o **teste de calibração do português** no Muse
 

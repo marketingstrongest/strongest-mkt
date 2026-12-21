@@ -49,6 +49,22 @@ Linguagem técnica: **simples** nos quatro primeiros formatos e **completa** só
 - Apresentador: **Marcus (real, com fotos de referência)** ou uma persona "pessoa que pesquisou muito", **nunca** uma persona apresentada como profissional de saúde.
 - Som: voz + ambiente. Sem música, ou trilha mínima.
 
+### 3b. React (subformato do Educativo, o de maior ROAS real da conta)
+
+- **Estrutura de edição**: tela dividida na vertical. Em cima, o **clipe do mito** (40% da tela); embaixo, a **resposta** (60%). Ou: o clipe do mito em tela cheia por 3–4s, um *freeze* e depois a resposta em tela cheia com o clipe pequeno no canto.
+- **Geração no Muse**: **2 prompts separados**.
+  1. **Clipe do mito** (5–8s): personagem fictício genérico (ex.: homem de 30 anos em estúdio de podcast caseiro, microfone na frente) dizendo o mito. **Nunca** imite uma pessoa real, um influenciador ou um programa existente.
+  2. **Resposta** (15–25s): Marcus (com @Image3) ou a persona, de frente, apontando para cima (onde fica o clipe), tom calmo de quem corrige com dados.
+- A resposta começa com uma reação ("Você viu o que ele acabou de falar?") e fecha com fatos do rótulo.
+
+### 3c. Narrado com B-roll (estilo "matriz", campeão de volume da conta)
+
+- **O que é**: voz em off da persona (ou do Marcus) sobre 4–6 planos de produto e uso: pote na bancada, pó no dosador, coqueteleira, gole, pessoa tomando no café da manhã.
+- **Duração**: 15–25s. **Pergunta no 1º segundo** + **lista de fatos do rótulo** + chamada final.
+- **Geração no Muse**: 1 prompt com planos ("Shot 1… Hard cut to…"), áudio `A calm female voice-over narrates in Brazilian Portuguese: "…"` (o narrador não aparece falando) e ambiente leve.
+- No **Plano B** (o Muse sem bom português), este é o formato mais fácil: `No speech.` no Muse + narração no ElevenLabs.
+- Conta dentro de **Lifestyle** (com rotina) ou de **Educativo** (com foco no rótulo) na distribuição do lote.
+
 ## 4. Treino / academia
 
 **O que é**: a persona na academia de bairro (não de fisiculturismo), em treino leve e realista.

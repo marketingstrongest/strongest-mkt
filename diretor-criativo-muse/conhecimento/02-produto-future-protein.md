@@ -8,17 +8,23 @@
 | Campo | Informação | Status |
 |---|---|---|
 | Nome | Future Protein | Confirmado |
-| Tipo | Proteína vegetal em pó (o cliente chama de "whey vegano", "whey vegetal" ou "whey sem lactose") | Confirmado |
+| Tipo | Proteína vegetal em pó. O cliente chama de "whey vegano", mas **nos anúncios nunca chame de whey**: "Não é whey. É melhor." | Confirmado |
 | Peso | 800 g | Confirmado |
 | Dose | **32 g (1 scoop dosador)** | Confirmado |
 | Doses por pote | **Cerca de 25** | Confirmado |
 | Proteína por dose | **25 g** (isolado de ervilha + isolado de arroz) | Confirmado |
-| Preço | **R$ 179,90**, em até **3x sem juros** | Confirmado (dez/2026). **Confira antes de cada lote**: preço muda |
+| Preço | **De R$ 299,90 por R$ 179,90**, em até **3x sem juros** (o site mostra "de/por") | Confirmado (dez/2026). **Só em texto na tela, cartela e copy, nunca no áudio** |
 | Custo por dose | **≈ R$ 7,20** (R$ 179,90 ÷ 25). Com PRIMEIRACOMPRA (10%): R$ 161,91 ≈ **R$ 6,48 por dose** | Calculado |
 | Sem lactose, vegana | Sim: zero lactose, 100% vegetal | Confirmado |
 | Sabores | **Baunilha e Macadâmia · Caramelo e Flor de Sal · Cacau e Avelã** | Confirmado |
-| Adoçante | Glicosídeos de steviol (stevia) (confirmado no Cacau e Avelã) | A CONFIRMAR nos outros sabores |
-| Outros ingredientes (Cacau e Avelã) | FOS (fibra prebiótica), cacau, L-leucina, vitaminas D e B12, goma xantana | Confirmado para Cacau e Avelã |
+| Adoçante | Glicosídeos de esteviol (**estévia**) | Confirmado (FAQ do site) |
+| Sem glúten | Sim | Confirmado (fato do rótulo usado nos anúncios campeões) |
+| Sem soja | — | **A CONFIRMAR**: não usar |
+| Ingredientes | Proteína isolada de ervilha, proteína isolada de arroz, FOS (inulina), cacau (conforme o sabor), aromas naturais, L-leucina, vitamina D, vitamina B12, glicosídeos de esteviol, goma xantana (+ ferro, conforme a tabela) | Confirmado (site) |
+| Preparo | 1 porção (32 g) + 200 a 300 ml de água ou bebida vegetal, na coqueteleira ou no liquidificador. Também vai em vitaminas, mingau e panquecas | Confirmado (site) |
+| Cashback | 15% (R$ 26,99 neste pote) para a próxima compra | Confirmado (site) |
+| Prazo | 3 a 8 dias úteis (estimativa do site) | **Nunca no áudio**. Na copy, só "entrega rápida" |
+| Brindes por faixa | Acima de R$ 219: energético · acima de R$ 259: colágeno e zinco · acima de R$ 299: creatina pura (1 por pedido) | Confirmado (site). Use só na copy de fundo de funil |
 | Aparência da embalagem | Descrever a partir da foto oficial (@Image1) | **Pendente**: fotos no Drive |
 
 ## Tabela nutricional (porção de 32 g)
@@ -36,7 +42,7 @@
 | Vitamina D | 2,5 µg | 17% |
 | Vitamina B12 | 1,2 µg | **50%** |
 | Ferro | 4,2 mg | **30%** |
-| Açúcares totais e adicionados, gordura trans | **Não contém quantidades significativas** | — |
+| Açúcares totais e adicionados, gordura trans | **Não contém quantidades significativas** (mesmo assim, **não diga "zero açúcar"** em anúncio) | — |
 
 **Aminograma (por 25 g de proteína)**: leucina 2,35 g · valina 1,89 g · isoleucina 1,26 g (**BCAAs ≈ 5,5 g**) · lisina 0,95 g · metionina 0,75 g · treonina 1,61 g · triptofano 0,35 g · histidina 0,70 g · arginina 2,42 g · ácido glutâmico 5,15 g · ácido aspártico 2,38 g. A ervilha e o arroz se complementam: a ervilha traz mais lisina e o arroz, mais metionina. Não diga "perfil completo": a tabela não lista a fenilalanina.
 
@@ -44,47 +50,48 @@
 
 ## Números fortes para roteiro (use sem arredondar errado)
 
-- **25 g de proteína em 139 kcal**, com **3 g de carboidrato** e **zero açúcar**.
+- **25 g de proteína em 139 kcal**, com **3 g de carboidrato**.
 - **50% da vitamina B12 do dia** e **30% do ferro do dia** em uma dose. Bom para P2 (canetinhas) e P1 (mulheres 40+), mas fale como **"tem ferro e B12"**, nunca como "repõe deficiência" ou "acaba com a anemia".
 - **1.700 mg de leucina adicionada** (≈ 2,35 g de leucina no total) e ≈ 5,5 g de BCAAs. Use em ângulos educativos (A10, A12).
 - **2,5 g de fibras** por dose.
-- **≈ R$ 7,20 por dose** (≈ R$ 6,48 com PRIMEIRACOMPRA). Use em A11 ("É caro?").
+- **≈ R$ 7,20 por dose** (≈ R$ 6,48 com PRIMEIRACOMPRA). Use em A11 ("É caro?"), **só em texto na tela e na copy**.
 - **25 doses**: quase um mês de uso diário.
 
 ## Benefícios que podem ser comunicados (linguagem segura)
 
-- **Proteína sem lactose e sem caseína**: uma opção para quem sente desconforto ou estufamento com o whey tradicional. Fale em leveza e conforto, nunca em "cura".
+- **Sem lactose**: o whey é feito de leite e tem lactose; o Future é de ervilha e arroz. Fale do **fato**, nunca do sintoma (estufamento, digestão).
 - **25 g de proteína por dose**: ajuda a bater a meta diária de proteína.
 - **Ervilha + arroz**: aminoácidos que se complementam, com leucina adicionada.
-- **Leve**: 139 kcal, 3 g de carboidrato, zero açúcar. Combina com quem come pouco (P2) e com quem cuida do peso.
+- **Números enxutos**: 139 kcal e 3 g de carboidrato por dose. Combina com quem come pouco (P2).
 - **Sabor de sobremesa**: três sabores. Contraste com o "gosto de terra" que muita gente associa à proteína vegetal.
-- **Proteína ajuda na manutenção e no ganho de massa muscular**, junto com treino e alimentação. Diga "ajuda" ou "contribui", nunca "garante".
-- **Prático**: bate em 30 segundos com água, leite vegetal, café gelado ou smoothie.
+- **Proteína e músculo**: só como informação geral ("proteína é importante pra quem treina"). Nunca prometa hipertrofia, "construção muscular" ou ganho de massa.
+- **Textura cremosa, dilui fácil, sem gosto de terra nem retrogosto**: elogios reais de clientes e argumento de anúncio campeão.
+- **Prático**: bate em segundos com água, bebida vegetal, café gelado ou vitamina com fruta.
 - **Com ferro, B12 e vitamina D**: "uma dose tem metade da B12 do dia". Nada de "repõe o que a canetinha tira".
 
 ## Para quem usa canetinhas (GLP-1): comunicação permitida
 
 - Fato de mercado: quem perde peso rápido pode perder massa muscular junto, e a proteína ajuda a preservar a massa magra. Fale de forma educativa e genérica.
-- Fato de comportamento: com o apetite reduzido, é difícil comer proteína suficiente. **25 g em 139 kcal**, leve no estômago, ajuda a bater a meta.
+- Fato de comportamento: com o apetite reduzido, é difícil comer proteína suficiente. **25 g de proteína em 139 kcal** é uma forma prática de incluir proteína.
 - Pode dizer: "tem ferro e B12, que eu também estava descuidando". Não pode dizer: "repõe as vitaminas que a caneta tira" nem "devolve a energia".
 - Nunca cite marcas de medicamento.
 
 ## Objeção principal: "É caro"
 
 Argumentos permitidos, nesta ordem de força:
-1. **Custo por dose**: "menos de R$ 7,50 por dose" (≈ R$ 7,20). Com PRIMEIRACOMPRA, "menos de R$ 6,50".
+1. **Custo por dose**: "menos de R$ 7,50 por dose" (≈ R$ 7,20), **em texto na tela**. No áudio: "fiz a conta por dose e caiu menos que um lanche".
 2. **Comparação com o dia a dia**: "custa menos que um lanche na rua" ou "que um pão de queijo com café". Não cite preço de terceiros.
-3. **Parcelamento**: R$ 179,90 em até 3x sem juros.
+3. **Parcelamento**: R$ 179,90 em até 3x sem juros (texto e copy).
 4. **Duração**: cerca de 25 doses, quase um mês.
 5. **Oferta**: PRIMEIRACOMPRA (10% na 1ª compra) **ou** cashback de 15% para a próxima. **Não acumulam.**
 6. **Frete grátis acima de R$ 99 para todo o Brasil**: o pote sozinho já passa disso.
 7. **Qualidade comprovada**: laudo por lote, matéria-prima importada.
-8. **Custo do erro**: "já gastei com proteína que estufava e ficou encostada no armário".
+8. **Custo do erro**: "já gastei com proteína que eu não conseguia tomar e ficou encostada no armário".
 
 ## Prova social disponível
 
 - **Mais de 10 mil clientes satisfeitos.**
-- **Muitas avaliações 5 estrelas no site**, com selo de compra verificada.
+- **112 avaliações no site, 86% com 5 estrelas, nota média ≈ 4,6** (dez/2026), com selo de compra verificada.
 - **Recomendada por médicos e nutricionistas** (como fato da marca, em legenda ou copy).
 - **Laudo de análise por lote** (strongest.com.br/pages/laudos).
 
@@ -107,9 +114,19 @@ Argumentos permitidos, nesta ordem de força:
    > "Muito bom! Estou adorando!"
 7. **Carlos M.** (09/12/2026):
    > "Bom"
+8. **Emerson L.**, sobre comparação, sabor e textura:
+   > "Achei melhor que whey protein. Melhor sabor e textura."
+9. **Maíra M.**:
+   > "Melhor composição. O mais gostoso do Brasil"
+10. **Compra verificada** (destaque do site), sobre sabor e preparo:
+   > "Doce na medida, sem gosto residual. Parece um milkshake, e eu faço com água mesmo."
+11. **Compra verificada** (destaque do site), sobre textura:
+   > "É saboroso e fica muito cremoso quando bate no liquidificador."
+
+> Evite citar reclamações operacionais (ex.: "não veio o dosador").
 
 **Insights das avaliações para roteiro**
-- **"Zero estufamento"** confirma o ângulo A01 com a voz real do cliente. Use como texto na tela em A01, A13 e A20.
+- **"Zero estufamento"** é a voz real do cliente, mas fala de sintoma: **risco médio**. No máximo 1 card por lote, em fundo de funil.
 - **Sensibilidade a adoçantes** é uma dor nova e real (Janaína). Veja o ângulo A21.
 - **Medo de arriscar o pote inteiro** e "potes são caros" reforçam A11 e A20 (custo por dose, avaliações e oferta da 1ª compra).
 - **Receita de gelo de café** é um uso real e diferente. Veja A21.

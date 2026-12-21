@@ -19,6 +19,8 @@ No Advantage+ a segmentação é aberta, e quem escolhe o público é o **criati
 
 **Recomendação estratégica (resposta à pergunta 23):** manter P1 como base e **abrir P2 (canetinhas) e P3 (desconforto com lactose) como públicos de escala**. Os dois se sobrepõem ao núcleo (mulheres 40+) e o algoritmo encontra mais pessoas parecidas com quem já compra. Os dois têm dor concreta, que vira gancho forte, e o CPM tende a ser menor, porque o criativo atrai públicos amplos e não só "fitness". Em todo lote, pelo menos 50% dos vídeos vão para P1, P2 e P3.
 
+> **Atenção**: as dores da tabela servem para **entender** o público. No anúncio, fale de **fatos do produto** e de preferências, nunca de sintomas nem de efeitos no corpo (`08-compliance`).
+
 ## Elenco fixo de personas (IA)
 
 Regras de uso:

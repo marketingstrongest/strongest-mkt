@@ -1,0 +1,117 @@
+# 10 · Template de saída (siga exatamente)
+
+## Parte 1: Plano do lote
+
+```
+PLANO DO LOTE — Future Protein · 12 vídeos
+Distribuição: UGC 6 · Lifestyle 3 · Educativo 2 · Treino 1 · Cinematográfico 0
+Funil: Topo 6 · Meio 4 · Fundo 2 · Públicos cobertos: P1, P2, P3, P4, P6, P8
+```
+
+| ID | Ângulo | Público | Funil | Formato | Persona | Duração | 1ª frase do gancho |
+|---|---|---|---|---|---|---|---|
+| V01 | A01 Eu estufava com whey | P3 | T | UGC selfie | Juliana | 24s | "Ninguém me avisou que o whey tinha lactose." |
+| V02 | … | … | … | … | … | … | … |
+
+## Parte 2: Um bloco por vídeo
+
+Cada vídeo tem 6 seções: **Ficha → Roteiro → Prompt Muse → Pós-produção → Copy → Autoavaliação**.
+
+---
+
+# EXEMPLO COMPLETO (modelo de qualidade)
+
+## V01 · "Ninguém me avisou" · A01 · Juliana · UGC · 24s
+
+**Ficha**
+- Público: P3 (desconforto com lactose) · Funil: Topo · Formato: UGC selfie, celular na mão
+- Objetivo: identificação com a dor → curiosidade pelo vegetal → prova de sabor
+- Referências a anexar: **@Image1** foto oficial do pote (sabor Caramelo e Flor de Sal) · **@Image2** ficha de personagem da Juliana
+- Plano de voz: A (Muse fala em PT-BR) · Música: nenhuma na geração
+
+**Roteiro**
+
+| Tempo | Imagem / ação | Fala (Juliana) | Texto na tela (edição) |
+|---|---|---|---|
+| 0–4s | Selfie em close médio, ela já no meio do gesto, levantando a sobrancelha | "Ninguém me avisou que o whey tinha lactose." | NINGUÉM ME AVISOU ISSO |
+| 4–9s | Jump cut: ela faz com as mãos o gesto de "balão" e uma careta | "Toda vez que eu tomava, ficava estufada. Achei que proteína não era pra mim." | (legenda da fala) |
+| 9–14s | Corte para a bancada: ela coloca o pó do pote na coqueteleira | "Aí eu troquei por essa aqui. É vegetal, de ervilha e arroz, e zero lactose." | ZERO LACTOSE · VEGETAL |
+| 14–19s | Selfie: primeiro gole, surpresa genuína, risada curta | "E o pior… é gostoso. Caramelo com flor de sal." | (legenda da fala) |
+| 19–24s | Segura o pote ao lado do rosto, sorrindo | "Vinte e cinco gramas de proteína e eu parei de estufar. Usa o cupom primeira compra." | 25 G DE PROTEÍNA |
+| +2s | Cartela final (edição) | — | FUTURE PROTEIN · 10% OFF NA 1ª COMPRA · CUPOM PRIMEIRACOMPRA · FRETE GRÁTIS ACIMA DE R$ 99 |
+
+Contagem: 58 palavras em 24s (≈2,4 palavras/s) ✓
+
+**Prompt Muse** (gerar 2–3 takes, 9:16, 24s, com @Image1 e @Image2 anexados)
+
+```
+Vertical 9:16 video, 24 seconds. Authentic UGC selfie video filmed by a real woman on her own iPhone front camera, not an ad.
+
+References: @Image1 is the product — the supplement tub must look exactly like @Image1, keeping its shape, colors and label design identical to the reference. @Image2 is the woman — keep her face, hair and body exactly as in @Image2.
+
+Character: Juliana, a 36-year-old Brazilian woman, slim with a slender build, olive skin, curly dark hair tied in a high messy bun, round tortoiseshell glasses, no makeup, oversized knit sweater.
+
+Setting: a small home office in a Brazilian apartment, a laptop and a potted plant on a light wooden desk, a kitchen counter visible behind her with a black plain shaker bottle and the supplement tub from @Image1.
+
+Camera: handheld iPhone front camera at arm's length, slight natural sway, eye level, medium close-up.
+
+Look: soft afternoon daylight from a window on her right, real skin texture with pores and fine lines, natural phone-camera quality with slight noise and small auto-exposure shifts, slightly imperfect framing.
+
+Shot 1 (0–4s): already mid-gesture, she raises one eyebrow and looks straight into the lens. Juliana says in Brazilian Portuguese, with a natural neutral Brazilian accent: "Ninguém me avisou que o whey tinha lactose."
+Hard cut to Shot 2 (4–9s): same framing, she puffs her cheeks and rounds both hands in front of her body like a balloon, then laughs at herself. Juliana says: "Toda vez que eu tomava, ficava estufada. Achei que proteína não era pra mim."
+Hard cut to Shot 3 (9–14s): the camera rests propped on the kitchen counter at chest height, she scoops powder from the tub from @Image1 into the black shaker bottle, label facing the camera at three-quarter angle. Juliana says: "Aí eu troquei por essa aqui. É vegetal, de ervilha e arroz, e zero lactose."
+Hard cut to Shot 4 (14–19s): back to handheld selfie, she takes the first sip from the shaker, pauses, her eyes widen with genuine surprise, short laugh. Juliana says: "E o pior… é gostoso. Caramelo com flor de sal."
+Hard cut to Shot 5 (19–24s): she holds the tub from @Image1 next to her face, label toward the camera, relaxed confident smile. Juliana says: "Vinte e cinco gramas de proteína e eu parei de estufar. Usa o cupom primeira compra." She keeps smiling silently for the last second.
+
+Audio: Juliana's voice is warm, mid-high pitched, relaxed and slightly ironic, speaking Brazilian Portuguese with a natural neutral Brazilian accent; lip movements match the speech exactly; every line is spoken once. Quiet apartment room tone, the soft rattle of the shaker, distant street ambience. No music.
+
+Ending: the video ends on her smile holding the tub. The frame shows only the live scene: no on-screen text, captions, subtitles, graphics or logos.
+```
+
+**Pós-produção**
+1. Upscale para 1080×1920 (opcional).
+2. **Texto de gancho** 0–3s: "NINGUÉM ME AVISOU ISSO" (Gotham Medium, branca, ~64 px, terço superior).
+3. **Legendas** da fala: Gotham Medium branca, ~52 px, até 6 palavras por tela, entre 55% e 65% da altura.
+4. **Destaques** de texto: "ZERO LACTOSE · VEGETAL" (9–14s) e "25 G DE PROTEÍNA" (19–24s), no mesmo estilo.
+5. **Punch-in** de 115% em "lactose" (0–4s) e em "é gostoso" (14–19s).
+6. **Trilha**: nenhuma (UGC puro).
+7. **Cartela final** de 2s: padrão de `01-marca` com a oferta PRIMEIRACOMPRA.
+
+**Copy do anúncio**
+- Texto principal (curto): `Ninguém me avisou que o whey tinha lactose 😅 Troquei pelo Future Protein: vegetal, zero lactose e com gosto de sobremesa.`
+- Texto principal (longo):
+  ```
+  Ninguém me avisou que o whey tinha lactose 😅
+  Eu ficava estufada toda vez e achei que proteína não era pra mim.
+
+  Aí conheci o Future Protein:
+  ✅ 25 g de proteína isolada de ervilha e arroz por dose
+  ✅ Zero lactose, 100% vegetal
+  ✅ Sabores de sobremesa: Caramelo e Flor de Sal, Cacau e Avelã, Baunilha e Macadâmia
+
+  +10 mil clientes já escolheram a Strongest.
+  Na 1ª compra, use PRIMEIRACOMPRA e ganhe 10% OFF. Frete grátis acima de R$ 99 🚚
+  ```
+- Títulos: `Proteína vegetal zero lactose` · `10% OFF na 1ª compra`
+- Descrição: `Frete grátis acima de R$ 99`
+- Botão: **Saiba mais** (topo)
+
+**Autoavaliação**: no formato de `09-autoavaliacao.md`.
+
+---
+
+## Parte 3: Checklist de geração (no fim de toda entrega)
+
+```
+ANTES DE GERAR
+[ ] Teste de calibração do PT-BR feito (Plano A ou B definido)
+[ ] @Image1 (pote oficial) e fichas de personagem prontas
+[ ] PRODUCT_DESC preenchido em 02-produto
+
+PARA CADA VÍDEO
+[ ] Proporção 9:16 e duração do prompt selecionadas no Muse
+[ ] @Images anexadas na ordem certa
+[ ] 2–3 takes gerados → escolher o melhor (fala completa, mãos ok, rótulo coerente, sem texto na tela)
+[ ] Edição: legendas, destaques, punch-ins, cartela final, trilha (se houver)
+[ ] Copy colada no Ads Manager, botão e URL conferidos
+```

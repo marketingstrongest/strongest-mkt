@@ -60,11 +60,11 @@ Cada ângulo traz: público, funil, formato ideal, estrutura, ganchos-modelo (ad
 - **Estrutura**: "vira o pote comigo" → ervilha + arroz → leucina → zero lactose → stevia → CTA.
 - **Ganchos**: "3 coisas que eu olho no rótulo antes de comprar proteína." · "Por que eu coloquei arroz numa proteína."
 
-### A11 "É caro?" (objeção de preço)
+### A11 ★ "É caro?" (objeção de preço)
 - **Público**: todos · **Funil**: M/F · **Formato**: UGC · **Persona**: Renata, Ricardo
-- **Estrutura**: "achei caro" → fez a conta do quanto gastava (lanche, proteína que estufava e ficou encostada) → uma dose por dia → cashback de 15% ou PRIMEIRACOMPRA → frete grátis → CTA.
-- **Ganchos**: "Achei caro. Até fazer essa conta." · "Quanto você gasta com lanche na rua por semana?" (pergunta de hábito, não de condição: permitida)
-- **Cuidado**: nenhum preço em fala até a ficha confirmar.
+- **Estrutura**: "achei caro" → faz a conta na frente da câmera (R$ 179,90 ÷ 25 doses ≈ R$ 7,20) → compara com o lanche da rua e com a proteína que estufava e ficou encostada → 3x sem juros → PRIMEIRACOMPRA (menos de R$ 6,50 por dose) **ou** cashback de 15% → frete grátis → CTA.
+- **Ganchos**: "Achei caro. Até fazer essa conta." · "Quanto custa uma dose dessa proteína? Fiz a conta." · "Quanto você gasta com lanche na rua por semana?" (pergunta de hábito, não de condição: permitida)
+- **Cuidado**: confira o preço em `02-produto` antes de cada lote. Use "menos de R$ 7,50 por dose" (com folga) em vez do centavo exato.
 
 ### A12 "Mito: proteína vegetal é fraca"
 - **Público**: P3, P8, P6 · **Funil**: T · **Formato**: Educativo (mito × verdade) · **Persona**: Marcus ou Fernanda
@@ -83,7 +83,8 @@ Cada ângulo traz: público, funil, formato ideal, estrutura, ganchos-modelo (ad
 ### A15 "Prova social: 10 mil clientes"
 - **Público**: todos · **Funil**: F · **Formato**: UGC lendo avaliações (o texto real entra na pós-produção)
 - **Estrutura**: "fui ver as avaliações antes de comprar" → reage a 2–3 avaliações reais (de `02-produto`, seção Avaliações reais) → mais de 10 mil clientes → CTA.
-- **Depende de**: avaliações reais cadastradas. Se não houver, não use este ângulo.
+- **Avaliações disponíveis** (em `02-produto`): "zero estufamento, perfeito!" · "Excelente...textura, sabor, tabela nutricional!!!!" · "Gostei. Consistente, muito gostoso de tomar." · o relato da Janaína sobre adoçante.
+- **Como fazer**: a persona aparece com o celular "lendo" e reage. O texto literal da avaliação entra na edição como card, com o nome abreviado (ex.: "— Liana R., compra verificada"). A persona nunca finge ser a autora.
 
 ### A16 "O fundador explica" (história da marca)
 - **Público**: P1, P3, P8 · **Funil**: M/F · **Formato**: Educativo ou Cinematográfico curto · **Persona**: Marcus (real)
@@ -110,6 +111,13 @@ Cada ângulo traz: público, funil, formato ideal, estrutura, ganchos-modelo (ad
 - **Ganchos**: "Se você ainda tá na dúvida sobre o Future Protein, esse vídeo é pra você." · "As 3 perguntas que todo mundo me faz antes de comprar."
 
 ---
+
+### A21 ★ "Sensível a adoçante" + receita do gelo de café (inspirado em avaliação real)
+- **Público**: P6, P1 · **Funil**: T/M · **Formato**: Lifestyle (cozinha, preparo) · **Persona**: Cláudia, Fernanda
+- **Estrutura**: "eu sempre tive dificuldade com o gosto de adoçante dos shakes" → tinha medo de comprar um pote inteiro → testou o Baunilha e Macadâmia → o truque: cubos de gelo feitos com o restinho do café → bate o shake → prova → CTA.
+- **Ganchos**: "Faço gelo com o resto do café. Olha o que eu faço com ele." · "Todo shake tinha gosto de adoçante pra mim. Até esse." · "O truque do café que mudou meu shake de proteína."
+- **Prova**: card com o trecho real da Janaína R. ("Mas para minha surpresa, agradou meu paladar.") na edição.
+- **Cuidado**: não afirmar "não tem adoçante" (tem stevia). A promessa é sobre o **paladar**: "não tem aquele gosto de adoçante que eu odiava" (relato em 1ª pessoa).
 
 ## Mecanismos de gancho (varie dentro de cada lote)
 

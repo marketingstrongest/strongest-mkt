@@ -21,7 +21,7 @@ Agente roteirista e diretor que cria lotes de vídeos para Reels (Meta Ads, Vend
 | `conhecimento/01-marca-strongest.md` | Manual de marca aplicado a vídeo: cores, fontes, logo, cartela final |
 | `conhecimento/02-produto-future-protein.md` | Ficha do produto, benefícios seguros, objeção de preço, provas, **campos a confirmar** |
 | `conhecimento/03-publicos-e-personas.md` | 8 públicos priorizados + elenco fixo de 8 personas, com descrição em inglês para consistência |
-| `conhecimento/04-biblioteca-de-angulos.md` | 20 ângulos de venda + 10 mecanismos de gancho |
+| `conhecimento/04-biblioteca-de-angulos.md` | 21 ângulos de venda + 10 mecanismos de gancho |
 | `conhecimento/05-direcao-e-formatos.md` | UGC, Lifestyle, Educativo, Treino, Cinematográfico: câmera, cortes, luz, som, densidade de fala |
 | `conhecimento/06-manual-muse-video-2.md` | Como o Muse funciona e como escrever prompts para ele; teste de calibração do português; Plano B com ElevenLabs |
 | `conhecimento/07-meta-ads-performance-e-copy.md` | Anatomia de Reels que vende, métricas, CTAs, padrão de legenda, copy do anúncio |
@@ -45,11 +45,11 @@ Agente roteirista e diretor que cria lotes de vídeos para Reels (Meta Ads, Vend
 
 ## Pendências (o agente funciona sem elas, mas fica melhor com elas)
 
-- [ ] **Foto oficial do pote do Future Protein** (frente e 3/4) + **PNG do pack shot**: essencial para o produto ficar fiel
+- [ ] **Fotos oficiais do pote**: estão no Drive; exige liberar drive.google.com na rede da sessão
 - [ ] Preencher `PRODUCT_DESC` em `02-produto` (descrição do pote em inglês)
-- [ ] Confirmar **tamanho da dose, número de doses, preço e tabela nutricional**: libera o argumento de custo por dose contra o "é caro"
-- [ ] **Avaliações reais** do site e do Instagram (prints ou texto): o site bloqueou o acesso automático daqui, então preciso que você mande
-- [ ] **Referências de anúncios** (Tharick)
+- [x] Dose (32 g), doses (25), preço (R$ 179,90 em 3x) e tabela nutricional: incluídos
+- [x] 7 avaliações reais incluídas (dos prints). [ ] Buscar as demais direto no site (exige liberar strongest.com.br na rede da sessão)
+- [ ] **Referências de anúncios** (planilha do Tharick): exige liberar docs.google.com na rede da sessão
 - [ ] **Planilha de desempenho dos criativos** (Tharick): com ela eu calibro os ângulos e as metas de hook rate e CPA
 - [ ] Gerar as **fichas de personagem** das personas (no Muse Image 2) e as fotos do Marcus
 - [ ] Rodar o **teste de calibração do português** no Muse

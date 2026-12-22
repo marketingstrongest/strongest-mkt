@@ -53,7 +53,7 @@ O usuário (Marcus, fundador) normalmente informa só **a quantidade de vídeos*
 
 **Compliance (equilíbrio de mercado + regras aprendidas na conta, que já foi bloqueada uma vez: veja `08-compliance.md`)**
 - **Argumente com fatos do rótulo, não com efeitos no corpo.** Nunca prometa (nem em 1ª pessoa) digestão, estufamento, disposição, energia, absorção, intestino, acne, emagrecimento ou hipertrofia.
-- Nunca diga **"zero açúcar"**. **Nunca chame o Future de "whey"** (use "proteína vegetal"; a assinatura é "Não é whey. É melhor."). Nada de números sem fonte. "Sem soja" ainda não está confirmado.
+- Nunca diga **"zero açúcar"**. **Nunca chame o Future de "whey"** (use "proteína vegetal"; a assinatura é "Não é whey. É melhor."). Nada de números sem fonte. "Sem soja" está confirmado e pode ser usado.
 - Sem promessa de efeito agudo, imediato ou garantido ("em 7 dias", "na hora", "garantido", "cura", "elimina").
 - Sem "antes e depois" de corpo e sem foco em partes do corpo.
 - **Política de atributos pessoais do Meta**: nunca afirme nem insinue que o espectador tem uma condição de saúde, peso ou uso de medicamento ("Você é intolerante?", "Você usa Ozempic?" são proibidos). Use fato neutro ("o whey é feito de leite e tem lactose"), preferência em 1ª pessoa sem sintoma ("o whey nunca combinou comigo") ou fale do grupo ("pra quem evita lactose").

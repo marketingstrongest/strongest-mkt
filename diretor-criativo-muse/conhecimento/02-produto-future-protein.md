@@ -19,13 +19,13 @@
 | Sabores | **Baunilha e Macadâmia · Caramelo e Flor de Sal · Cacau e Avelã** | Confirmado |
 | Adoçante | Glicosídeos de esteviol (**estévia**) | Confirmado (FAQ do site) |
 | Sem glúten | Sim | Confirmado (fato do rótulo usado nos anúncios campeões) |
-| Sem soja | — | **A CONFIRMAR**: não usar |
+| Sem soja | Sim: o rótulo traz "ZERO SOJA" (no Cacau e Avelã, "ZERO PROTEÍNA DA SOJA") | Confirmado pelo fundador |
 | Ingredientes | Proteína isolada de ervilha, proteína isolada de arroz, FOS (inulina), cacau (conforme o sabor), aromas naturais, L-leucina, vitamina D, vitamina B12, glicosídeos de esteviol, goma xantana (+ ferro, conforme a tabela) | Confirmado (site) |
 | Preparo | 1 porção (32 g) + 200 a 300 ml de água ou bebida vegetal, na coqueteleira ou no liquidificador. Também vai em vitaminas, mingau e panquecas | Confirmado (site) |
 | Cashback | 15% (R$ 26,99 neste pote) para a próxima compra | Confirmado (site) |
 | Prazo | 3 a 8 dias úteis (estimativa do site) | **Nunca no áudio**. Na copy, só "entrega rápida" |
 | Brindes por faixa | Acima de R$ 219: energético · acima de R$ 259: colágeno e zinco · acima de R$ 299: creatina pura (1 por pedido) | Confirmado (site). Use só na copy de fundo de funil |
-| Aparência da embalagem | Descrever a partir da foto oficial (@Image1) | **Pendente**: fotos no Drive |
+| Aparência da embalagem | Pote preto brilhante, alto, com tampa de rosca preta larga; rótulo verde-limão metálico e holográfico, com "FUTURE PROTEIN" em branco | Confirmado (fotos) |
 
 ## Tabela nutricional (porção de 32 g)
 
@@ -134,15 +134,28 @@ Argumentos permitidos, nesta ordem de força:
 
 ## Descrição visual da embalagem para o Muse
 
-> Preencha com uma frase em inglês, que será repetida em todo prompt. **Pendente: fotos no Drive.**
-> Formato: `a matte black cylindrical supplement tub with a lime-green screw lid and a white label reading "FUTURE PROTEIN"`
+> Repita esta frase em inglês em todo prompt, junto com a foto anexada como @Image1.
 
-- `PRODUCT_DESC =` _(pendente)_
+- `PRODUCT_DESC =` `a tall, glossy black cylindrical plastic supplement tub with a wide black screw lid, wrapped in a shiny metallic lime-green holographic label with a faint faceted leaf pattern and a black diagonal band at its left edge; on the label: the white Strongest "S" logo with "STRONGEST SUPPLEMENTS" at the top, very large bold white block letters "FUTURE PROTEIN" in the center, a row of four small circular icons below, and a small black "800g" tag at the bottom right`
 
-## Fotos oficiais necessárias (para anexar no Muse)
+## Fotos de referência (pasta `referencias/` do repositório)
 
-1. Pote de frente, fundo branco, alta resolução (@Image1, em todo vídeo).
-2. Pote em 3/4, para planos em que a pessoa segura o pote.
-3. Pack shot em PNG sem fundo, para a cartela final.
+| Arquivo | Uso no Muse |
+|---|---|
+| `image1-produto-frente.jpg` | **@Image1 padrão**: pote de frente, sabor Cacau e Avelã, fundo claro |
+| `image1b-produto-fundo-preto.jpg` | @Image1 alternativo para o Cinematográfico ou cenas escuras |
+| `produto-close-rotulo.jpg` | Referência extra do rótulo (anexe como imagem adicional quando o rótulo aparecer de perto) |
 
-Pasta de fotos: https://drive.google.com/drive/folders/129T9mDdgyeX7AA4TlwPukR0ZPqfUFAdr
+Pasta original (fotos de creators): https://drive.google.com/drive/folders/129T9mDdgyeX7AA4TlwPukR0ZPqfUFAdr. **Os rostos das creators são de pessoas reais: nunca use essas fotos como referência de persona.**
+
+**Observações do rótulo**:
+- O rótulo traz impresso "ZERO AÇÚCAR". Ele pode aparecer no vídeo (é a embalagem), mas a frase **não entra no roteiro, na legenda nem na copy** (regra da conta).
+- O nome do sabor aparece pequeno, no canto inferior direito. Não é preciso mostrar.
+
+## Assinatura visual vista nas fotos (use nos cenários)
+
+- O shake servido em **taça de vidro com pé** (taça de sobremesa ou de vinho), em vez de copo comum: aparece em quase todas as fotos de sucesso.
+- **Coqueteleira preta com bico verde-limão** (a da Strongest). No Muse, descreva "a plain black shaker bottle with a lime-green flip spout", sem logo.
+- Receitas em tigela: mingau ou creme com frutas (uva, morango) e lascas de chocolate.
+- Cenários: sala clara com plantas, bancada de granito preto, mesa de trabalho com notebook.
+- Pose campeã do UGC: o pote ao lado do rosto, sorriso aberto, selfie.

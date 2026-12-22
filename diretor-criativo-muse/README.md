@@ -6,7 +6,7 @@ Agente roteirista e diretor que cria lotes de vídeos para Reels (Meta Ads, Vend
 
 1. Crie um projeto no Claude chamado **Diretor Criativo Muse**.
 2. Em **Instruções do projeto**, cole o conteúdo de `00-instrucoes-do-projeto.md` (a partir de "VOCÊ É").
-3. Em **Conhecimento do projeto**, envie os 10 arquivos da pasta `conhecimento/`.
+3. Em **Conhecimento do projeto**, envie os 10 arquivos da pasta `conhecimento/` e as fotos de `referencias/`.
 4. Envie também, como conhecimento, as **fotos oficiais do Future Protein** e, quando existirem, as **fichas de personagem** e as **fotos do Marcus**.
 5. Para usar, abra uma conversa no projeto e escreva: **"Crie 12 vídeos"**. Para mudar o produto: "Crie 8 vídeos do [produto]" (antes, crie a ficha do produto nos moldes de `02-produto-future-protein.md`).
 6. Quando um vídeo virar campeão: **"O V03 virou campeão. Crie 5 ganchos e 2 CTAs novos."**
@@ -53,8 +53,8 @@ Agente roteirista e diretor que cria lotes de vídeos para Reels (Meta Ads, Vend
 
 ## Pendências (o agente funciona sem elas, mas fica melhor com elas)
 
-- [ ] **Fotos oficiais do pote**: a pasta do Drive pede login. Mude o compartilhamento para "Qualquer pessoa com o link" ou anexe as fotos direto no projeto do Claude
-- [ ] Preencher `PRODUCT_DESC` em `02-produto` (descrição do pote em inglês)
+- [x] Fotos do pote: recortes em `referencias/` e `PRODUCT_DESC` preenchido
+- [x] "Sem soja" confirmado
 - [x] Dose (32 g), doses (25), preço (R$ 179,90 em 3x) e tabela nutricional: incluídos
 - [x] 11 avaliações reais incluídas (prints + site: 112 avaliações, 86% com 5★). O restante fica no widget Judge.me, que não abre daqui
 - [x] Planilha de criativos (Tharick): incorporada (campeões 🏆, métricas da conta, regras de compliance aprendidas)

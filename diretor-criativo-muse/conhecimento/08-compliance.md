@@ -12,7 +12,6 @@ Postura definida pelo fundador: **não ser rígido demais, mas respeitar o aceit
 | **Chamar o Future de "whey"** | "Whey vegano", "whey vegetal", "meu whey" | "Proteína vegetal", "Future Protein". Comparar com o whey pode: "**Não é whey. É melhor.**" |
 | **Números sem fonte e superlativos técnicos** | "68% da população", "whey é veneno", "máxima performance" | Só números da ficha (`02-produto`) |
 | **Preço, cupom ou prazo no áudio** (o vídeo morre quando a oferta muda) | "Por R$ 179", "usa o cupom", "chega em 3 dias", "na Black" | Preço, cupom e frete vão **só no texto na tela, na cartela final e na copy** |
-| **"Sem soja"** | — | **A confirmar** no rótulo dos três sabores |
 | Promessa de efeito agudo, imediato ou garantido | "Em 7 dias", "garantido", "na hora" | "Faz parte da minha rotina" |
 | Antes e depois de corpo, ou foco em partes do corpo | Close na barriga ou no braço | Rosto, mãos e produto |
 | Nome comercial de medicamento | Ozempic, Mounjaro, Wegovy | "Canetinhas", "canetas para emagrecer", "tratamento com GLP-1" |
@@ -34,7 +33,7 @@ Postura definida pelo fundador: **não ser rígido demais, mas respeitar o aceit
 
 1. Alguma frase promete efeito no corpo (digestão, energia, intestino, músculo, peso)? → trocar por fato do rótulo.
 2. Alguma frase junta "você/seu/sua" com sintoma, corpo, peso ou remédio? → reescrever.
-3. Aparece "zero açúcar", "whey vegano/vegetal", "sem soja" ou número sem fonte? → remover.
+3. Aparece "zero açúcar", "whey vegano/vegetal" ou número sem fonte? → remover.
 4. Preço, cupom, prazo ou "Black" no **áudio**? → mover para texto na tela, cartela e copy.
 5. Algum plano foca em parte do corpo? Persona com número de resultado? → corrigir.
 6. Concorrente, remédio, ANA10, slogan, cupons somados ou música comercial? → remover.

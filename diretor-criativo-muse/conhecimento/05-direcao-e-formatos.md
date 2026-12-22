@@ -115,4 +115,4 @@ Especifique sempre:
 - Casa brasileira real de classe média, organizada mas vivida (um pano de prato, uma fruteira, um ímã na geladeira).
 - Sem marcas visíveis de terceiros (canecas, eletrodomésticos, roupas).
 - Roupa de cores neutras. Um acento verde-limão, verde ou preto é bem-vindo.
-- Coqueteleira **lisa** (preta ou transparente com tampa verde-limão), sem logo gerado pela IA.
+- Coqueteleira **preta lisa com bico verde-limão** (sem logo gerado pela IA). Para servir, prefira a **taça de vidro com pé**, assinatura visual das fotos da marca.

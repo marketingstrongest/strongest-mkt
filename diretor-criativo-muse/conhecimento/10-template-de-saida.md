@@ -51,7 +51,7 @@ References: @Image1 is the product — the supplement tub must look exactly like
 
 Character: Juliana, a 36-year-old Brazilian woman, slim with a slender build, olive skin, curly dark hair tied in a high messy bun, round tortoiseshell glasses, no makeup, oversized knit sweater.
 
-Setting: a small home office in a Brazilian apartment, a laptop and a potted plant on a light wooden desk, a kitchen counter visible behind her with a black plain shaker bottle and the supplement tub from @Image1.
+Setting: a small home office in a Brazilian apartment, a laptop and a potted plant on a light wooden desk, a kitchen counter visible behind her with a plain black shaker bottle with a lime-green flip spout and the supplement tub from @Image1 (a tall, glossy black cylindrical plastic supplement tub with a wide black screw lid, wrapped in a shiny metallic lime-green holographic label with a faint faceted leaf pattern and a black diagonal band at its left edge; on the label: the white Strongest "S" logo with "STRONGEST SUPPLEMENTS" at the top, very large bold white block letters "FUTURE PROTEIN" in the center, a row of four small circular icons below, and a small black "800g" tag at the bottom right).
 
 Camera: handheld iPhone front camera at arm's length, slight natural sway, eye level, medium close-up.
 

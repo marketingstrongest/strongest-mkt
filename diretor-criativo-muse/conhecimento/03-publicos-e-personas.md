@@ -9,7 +9,7 @@ No Advantage+ a segmentação é aberta, e quem escolhe o público é o **criati
 | # | Público | Dor ou desejo central | Potencial | Por quê |
 |---|---|---|---|---|
 | P1 ★ | **Mulheres 40+** (núcleo atual de compradoras) | Energia, força para a vida, não perder massa com a idade, cuidar de si | Base de conversão | Quem já compra. É onde o CAC já é conhecido |
-| P2 ★ | **Quem usa canetinhas (GLP-1)** | Emagrecer sem ficar flácida e fraca; comer pouco e não bater a proteína; falta de energia | **Maior aposta para escala com CAC baixo** | Público grande e crescendo rápido no Brasil, com dor urgente e intenção alta. Proteína leve e sem lactose combina com o estômago sensível do tratamento. Concorrência criativa ainda baixa |
+| P2 ★ | **Quem usa canetinhas (GLP-1)** | Come pouco e não bate a meta de proteína; quer cuidar da alimentação durante o tratamento | **Maior aposta para escala com CAC baixo** | Público grande e crescendo rápido no Brasil, com dor urgente e intenção alta. 25 g de proteína em 139 kcal por dose, sem lactose, combina com quem come pouco. Concorrência criativa ainda baixa |
 | P3 ★ | **Desconforto com lactose ou caseína** (estufamento, peso, gases com whey) | Quer tomar proteína sem passar mal | **Escala ampla** | Uma parcela grande dos adultos brasileiros tem algum grau de má digestão da lactose. Muita gente desistiu do whey por isso |
 | P4 | **Iniciantes de academia que começaram depois dos 35–40** | Insegurança, "já é tarde?", não sabe por onde começar | Alto engajamento | Identificação forte. Combina com a persona aspiracional e alcançável |
 | P5 | **Mulher que quer definir** (35–45) | Firmeza, tônus, constância | Médio-alto | Sobrepõe com P1 e P4 |
@@ -34,8 +34,8 @@ Regras de uso:
 |---|---|---|---|---|---|
 | REN | **Renata** | 38 | P4, P5, P3 | Analista administrativa, mãe de dois, começou a musculação aos 37. Prática e um pouco tímida, ri de si mesma | Feminina, 30–40 anos, média-grave, calorosa, ritmo natural |
 | CLA | **Cláudia** | 44 | P1, P7, P6 | Professora, acorda cedo, quer disposição para o dia todo. Expressiva e bem-humorada | Feminina, 40–50 anos, média, sorridente, articulada |
-| PAT | **Patrícia** | 41 | P2 | Gerente comercial, usa canetinha há alguns meses, emagreceu e começou a se sentir fraca. Direta e honesta | Feminina, 40 anos, média-grave, tom de confidência |
-| JUL | **Juliana** | 36 | P3, P6 | Designer, trabalha em home office, desistiu do whey porque estufava. Leve e irônica | Feminina, 30–35 anos, média-aguda, descontraída |
+| PAT | **Patrícia** | 41 | P2 | Gerente comercial, usa canetinha há alguns meses, come bem menos e percebeu que faltava proteína no prato. Direta e honesta | Feminina, 40 anos, média-grave, tom de confidência |
+| JUL | **Juliana** | 36 | P3, P6 | Designer, trabalha em home office, desistiu do whey porque nunca combinou com ela. Leve e irônica | Feminina, 30–35 anos, média-aguda, descontraída |
 | FER | **Fernanda** | 39 | P8, P6 | Vegetariana há anos, cozinha muito, exigente com sabor | Feminina, 35–40 anos, média, calma e segura |
 | LUC | **Luciana** | 47 | P1, P7 | Empresária, entrou na fase da menopausa, preocupada em não perder força. Elegante e objetiva | Feminina, 45–50 anos, grave, segura, pausada |
 | RIC | **Ricardo** | 43 | P2, P7 | Contador, usa canetinha, começou caminhada e musculação leve. Simpático, "pai de família" | Masculina, 40–45 anos, média-grave, amigável |
@@ -45,7 +45,7 @@ Regras de uso:
 
 - **REN Renata**: `Renata, a 38-year-old Brazilian woman, slim with little muscle definition, light-brown skin, shoulder-length wavy dark-brown hair often in a loose low ponytail, thin eyebrows, small gold stud earrings, natural makeup, real skin texture with faint smile lines`
 - **CLA Cláudia**: `Cláudia, a 44-year-old Brazilian woman, slim and lean with soft arms, fair skin with light freckles, straight chin-length chestnut bob haircut, expressive eyes, light-pink lipstick, delicate silver necklace, visible fine lines around the eyes`
-- **PAT Patrícia**: `Patrícia, a 41-year-old Brazilian woman who recently lost weight, slim frame with soft, slightly loose arms, medium-tan skin, long straight black hair with a middle part, minimal makeup, small hoop earrings, tired but hopeful eyes`
+- **PAT Patrícia**: `Patrícia, a 41-year-old Brazilian woman who recently lost weight, slim frame, medium-tan skin, long straight black hair with a middle part, minimal makeup, small hoop earrings, warm, hopeful eyes`
 - **JUL Juliana**: `Juliana, a 36-year-old Brazilian woman, slim with a slender build, olive skin, curly dark hair tied in a high messy bun, round tortoiseshell glasses, no makeup, a cream chunky-knit crew-neck pullover sweater, closed, no cardigan`
 - **FER Fernanda**: `Fernanda, a 39-year-old Brazilian woman, slim and slender, warm brown skin, short natural curly black hair, small nose ring, linen shirt, calm confident expression`
 - **LUC Luciana**: `Luciana, a 47-year-old Brazilian woman, slim with little muscle tone, fair skin, straight shoulder-length honey-blonde hair with subtle gray roots, pearl earrings, light makeup, visible expression lines, elegant posture`

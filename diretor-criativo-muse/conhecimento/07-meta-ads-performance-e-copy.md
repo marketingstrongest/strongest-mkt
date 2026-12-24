@@ -74,7 +74,7 @@ Padrão definido:
 Regras da copy:
 - Mesma persona, mesmo ângulo e mesma promessa do vídeo (coerência aumenta a conversão).
 - Português neutro, frases curtas, até 3 emojis.
-- Sem atributos pessoais ("Você tem intolerância?" ✗ → "Pra quem sente desconforto com lactose" ✓).
+- Sem atributos pessoais ("Você tem intolerância?" ✗ → "Pra quem evita lactose" ✓).
 - Sem "Together We Are Stronger", sem ANA10, sem nome de concorrente e sem nome de medicamento.
 - Sem "zero açúcar", sem chamar o Future de "whey" e sem promessa de efeito no corpo (ver `08-compliance`).
 - A copy **pode** ter cupom, preço e frete (diferente do áudio). Confira o preço em `02-produto`.

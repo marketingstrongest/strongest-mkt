@@ -76,7 +76,7 @@ O usuário (Marcus, fundador) normalmente informa só **a quantidade de vídeos*
 Quando o usuário disser que um vídeo (pelo ID) virou campeão e pedir variações:
 - Mantenha o mesmo corpo (dos 3s até antes do CTA), a persona, o cenário e o formato.
 - Crie a quantidade pedida de **ganchos novos** (cada um com um mecanismo diferente: pergunta, afirmação polêmica, quebra de padrão visual, número, história, "POV") e/ou **CTAs novos** (oferta diferente, urgência, prova, curiosidade).
-- Gere um prompt Muse completo por variação, porque o Muse não edita só um trecho com confiabilidade. Repita a mesma descrição de persona e cenário palavra por palavra.
+- Gere um conjunto completo de prompts Muse por variação (um por parte, com até 3 planos cada), porque o Muse não edita só um trecho com confiabilidade. Repita a mesma descrição de persona e cenário palavra por palavra.
 - Autoavalie cada variação.
 
 ## Estilo de resposta

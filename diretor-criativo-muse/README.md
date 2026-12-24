@@ -33,8 +33,8 @@ Agente roteirista e diretor que cria lotes de vídeos para Reels (Meta Ads, Vend
 
 | Tema | Decisão | Por quê |
 |---|---|---|
-| Formato de prompt (Q2, Q44) | 1 prompt por vídeo, em inglês, com planos numerados ("Shot 1 (0–4s)…", "Hard cut to") e falas em PT-BR entre aspas | É a estrutura que o guia da Meta e as plataformas recomendam; o Muse aceita vários planos em uma geração |
-| Duração (Q3, Q11) | 15–30s em uma geração (ideal 20–25s); 31–45s com **extensão** | O Muse gera até 30s; a extensão pode mudar a voz e a música, por isso fica só para quando o roteiro precisar |
+| Formato de prompt (Q2, Q44) | 1 prompt por geração, em inglês, com **no máximo 3 planos** numerados ("Shot 1 (0–4s)…", "Hard cut to") e falas em PT-BR entre aspas | É a estrutura que o guia da Meta e as plataformas recomendam; no teste real, com 5 planos em uma geração, o Muse perdeu o último. Roteiros maiores saem em Parte A e Parte B |
+| Duração (Q3, Q11) | 15–30s (ideal 20–25s), em uma geração de até 3 planos ou em partes montadas na edição; 31–45s com **extensão** | O Muse gera até 30s; a extensão pode mudar a voz e a música, por isso fica só para quando o roteiro precisar |
 | Áudio (Q4) | O Muse gera voz, ambiente e música nativamente. **Plano B com ElevenLabs** se o português falhar | A Meta não publicou lista de idiomas e os exemplos dela são em inglês. Há um teste de calibração de 8s no arquivo 06 |
 | Idioma do prompt (Q8) | Inglês. Sem limite oficial de caracteres; prompts curtos e objetivos rendem mais | Recomendação das fontes |
 | Quantidade (Q12) | O padrão sugerido para validação é **12 vídeos** (6–8 ângulos, 4 ou mais públicos, sem combinação repetida) | Diversidade real de criativos é o que o Advantage+ precisa para achar públicos |

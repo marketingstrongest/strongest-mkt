@@ -71,7 +71,7 @@
 
 ## Para quem usa canetinhas (GLP-1): comunicação permitida
 
-- Fato de mercado: quem perde peso rápido pode perder massa muscular junto, e a proteína ajuda a preservar a massa magra. Fale de forma educativa e genérica.
+- Fato de mercado: quem perde peso rápido pode perder massa muscular junto, e proteína é importante nessa fase. Fale de forma educativa e genérica, sem prometer que o produto preserva músculo (`08-compliance`).
 - Fato de comportamento: com o apetite reduzido, é difícil comer proteína suficiente. **25 g de proteína em 139 kcal** é uma forma prática de incluir proteína.
 - Pode dizer: "tem ferro e B12, que eu também estava descuidando". Não pode dizer: "repõe as vitaminas que a caneta tira" nem "devolve a energia".
 - Nunca cite marcas de medicamento.
@@ -153,6 +153,7 @@ Pasta original (fotos de creators): https://drive.google.com/drive/folders/129T9
 **Observações do rótulo**:
 - O rótulo traz impresso "ZERO AÇÚCAR". Ele pode aparecer no vídeo (é a embalagem), mas a frase **não entra no roteiro, na legenda nem na copy** (regra da conta).
 - O nome do sabor aparece pequeno, no canto inferior direito. Não é preciso mostrar.
+- **O sabor dito na fala é sempre o do pote da @Image1.** Com a foto padrão, é Cacau e Avelã. Para falar de outro sabor, anexe a foto do pote desse sabor.
 
 ## Assinatura visual vista nas fotos (use nos cenários)
 

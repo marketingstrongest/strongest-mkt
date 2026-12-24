@@ -7,7 +7,7 @@ Pesquisa de dezembro de 2026 (lançamento em 16/12/2026). As fontes são o guia 
 | Item | Valor |
 |---|---|
 | Duração por geração | **4 a 30 segundos** (segundos inteiros) |
-| Melhor aderência ao prompt | Takes de **até ~10s** por plano; clipes de 15–30s funcionam bem com a estrutura por planos ("Shot 1, Shot 2…") |
+| Melhor aderência ao prompt | Takes de **até ~10s** por plano; clipes mais longos usam a estrutura por planos ("Shot 1, Shot 2…"), com **no máximo 3 planos por geração** |
 | Proporção | 16:9, **9:16**, 1:1, 4:3, 3:4, 21:9. **Use sempre 9:16** |
 | Resolução | 720p, 24 fps (o Meta aceita no Reels; se quiser, faça upscale para 1080×1920 na edição) |
 | Áudio | **Nativo e sincronizado** em toda geração: fala com lip-sync, efeitos, ambiente e música |
@@ -32,7 +32,7 @@ Pesquisa de dezembro de 2026 (lançamento em 16/12/2026). As fontes são o guia 
 4. SETTING       — cenário concreto e objetos que importam
 5. CAMERA        — UM modo de câmera para o vídeo (ou um por plano)
 6. LOOK          — luz nomeada + textura real + imperfeições
-7. SHOTS         — linha do tempo com segundos: "Shot 1 (0–4s): … She says: "…""
+7. SHOTS         — no máximo 3 planos; linha do tempo com segundos: "Shot 1 (0–4s): … She says: "…""
 8. AUDIO         — voz (idioma, sotaque, timbre), ambiente (2–3 sons no máximo), música ou "No music."
 9. ENDING        — como termina + "The frame shows only the live scene: no on-screen text, captions, subtitles, graphics or logos."
 ```
@@ -74,7 +74,7 @@ Pesquisa de dezembro de 2026 (lançamento em 16/12/2026). As fontes são o guia 
 1. Gere a parte 1 com até 30s, terminando em um gesto natural (sem fala no último 1s).
 2. Use **Extend / Continue** com o prompt da parte 2, que começa assim:
    `Continue the previous video seamlessly from its last frame. Same person, same outfit, same location, same lighting, same camera style, same 9:16 framing.`
-   Em seguida repita a descrição da persona e os @Image, e escreva os planos da parte 2 com segundos contados a partir do zero.
+   Em seguida repita a descrição da persona e os @Image, e escreva os planos da parte 2 (no máximo 3) com segundos contados a partir do zero.
 3. Atenção: voz e música podem mudar entre as partes. Por isso, **prefira 15–30s**. Use extensão só quando o roteiro realmente pedir.
 
 ## Fluxo de geração recomendado

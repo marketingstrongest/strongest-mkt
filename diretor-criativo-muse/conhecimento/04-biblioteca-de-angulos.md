@@ -36,21 +36,22 @@ Cada ângulo traz: público, funil, formato ideal, estrutura, ganchos-modelo (ad
 - **Ganchos**: "Ninguém me avisou que o whey tinha lactose." · "Larguei o whey e achei que proteína não era pra mim." · "O whey é feito de leite. Demorei anos pra perceber isso."
 - **Cuidado**: nada de sintoma (estufar, pesar, digestão), nem em 1ª pessoa. Falamos do **fato** (lactose) e da **preferência** ("não combinava comigo").
 
-### A02 ★ "Canetinha: emagrecer sem perder músculo"
+### A02 ★ "Canetinha: e a proteína?"
 - **Público**: P2 · **Funil**: T · **Formato**: UGC (confissão no carro ou no quarto) · **Persona**: Patrícia, Ricardo
-- **Estrutura**: está emagrecendo com a canetinha → percebeu fraqueza ou braço "mole" → aprendeu que dá para perder massa muscular junto → proteína para ajudar a preservar → mas come pouco e o whey pesava → Future, leve, 25 g por dose → CTA.
-- **Ganchos**: "O que ninguém te conta sobre as canetinhas." · "Eu tô emagrecendo, mas tava perdendo o que não devia." · "Se você está no tratamento com GLP-1, ouve isso." (falar ao grupo é permitido; afirmar a condição do espectador não é)
-- **Cuidado**: zero nome de medicamento e nenhuma promessa sobre o efeito do remédio.
+- **Estrutura**: está no tratamento com a canetinha e come bem menos → informação geral: "quando a gente emagrece rápido, é comum perder massa muscular junto, e proteína é importante pra isso" → percebeu que quase não tinha proteína no prato → Future: 25 g de proteína em 139 kcal por dose, de ervilha e arroz, sem lactose → CTA.
+- **Ganchos**: "O que ninguém te conta sobre as canetinhas." · "Comecei a canetinha e ninguém me falou de proteína." · "Pra quem tá no tratamento com GLP-1: ninguém fala dessa parte." (falar ao grupo é permitido; juntar "você" com o tratamento não é)
+- **Cuidado**: zero nome de medicamento e nenhuma promessa sobre o efeito do remédio. Nada de sintoma ou de corpo, nem em 1ª pessoa (fraqueza, flacidez, braço "mole", whey que "pesava"), e nunca prometa que o Future preserva músculo.
 
 ### A03 ★ "Bater a proteína comendo pouco"
 - **Público**: P2, P1 · **Funil**: M · **Formato**: Lifestyle (dia na vida) · **Persona**: Patrícia, Cláudia
-- **Estrutura**: mostra o prato pequeno → "minha meta de proteína não fecha" → 1 dose = 25 g, leve no estômago → preparo rápido → rotina.
-- **Ganchos**: "Meu almoço agora é isso aqui. E a proteína? Resolvi assim." · "25 gramas de proteína num copo que não pesa."
+- **Estrutura**: mostra o prato pequeno → "minha meta de proteína não fecha" → 1 dose = 25 g de proteína em 139 kcal → preparo rápido → rotina.
+- **Ganchos**: "Meu almoço agora é isso aqui. E a proteína? Resolvi assim." · "25 gramas de proteína em 139 calorias. Num copo só."
+- **Cuidado**: fale do tamanho do prato e dos números do rótulo. Nada de "leve no estômago", "não pesa" ou digestão.
 
 ### A04 ★ "Odeio gosto de whey" (desafio do sabor)
 - **Evidência**: "Você ainda tapa o nariz pra tomar seu whey?" teve ROAS real 1,63.
 - **Público**: P6, P3 · **Funil**: T · **Formato**: UGC (reação de prova) · **Persona**: Cláudia, Juliana, Ricardo, com marido ou amiga
-- **Estrutura**: preconceito ("proteína vegetal tem gosto de terra") → prova ao vivo → reação genuína → nomeia o sabor (Caramelo e Flor de Sal) → CTA.
+- **Estrutura**: preconceito ("proteína vegetal tem gosto de terra") → prova ao vivo → reação genuína → nomeia o sabor **do pote em cena** (na foto padrão, Cacau e Avelã) → CTA.
 - **Ganchos**: "Proteína vegetal com gosto de terra? Vou provar na frente de vocês." · "Meu marido odeia whey. Dei isso sem contar o que era." · "Isso aqui tem gosto de sobremesa e é proteína."
 
 ### A05 ★🏆 "Comecei a treinar depois dos 35/40"
@@ -124,7 +125,7 @@ Cada ângulo traz: público, funil, formato ideal, estrutura, ganchos-modelo (ad
 
 ### A17 "Dia na vida de uma mulher 40+ que cuida de si"
 - **Público**: P1, P5 · **Funil**: T · **Formato**: Lifestyle (montagem com voz em off da persona) · **Persona**: Luciana
-- **Estrutura**: 5–6 mini-cenas (acorda, shake, trabalho, caminhada ou treino, jantar) → narração calma → CTA.
+- **Estrutura**: 5–6 mini-cenas (acorda, shake, trabalho, caminhada ou treino, jantar), geradas em 2 partes de até 3 planos → narração calma → CTA.
 - **Ganchos**: "Tenho 47 anos e essa é a minha rotina." · "O que mudou quando eu parei de ignorar a proteína."
 
 ### A18 "Erro comum: pouca proteína"
@@ -155,7 +156,7 @@ Cada ângulo traz: público, funil, formato ideal, estrutura, ganchos-modelo (ad
 1. **Confissão**: "Eu tenho vergonha de admitir…"
 2. **Contraintuitivo**: "Eu parei de tomar whey e foi a melhor coisa que fiz."
 3. **Pergunta de grupo**: "Quem tá nas canetinhas precisa ouvir isso."
-4. **Número ou especificidade**: "25 gramas num copo que não pesa."
+4. **Número ou especificidade**: "25 gramas de proteína em 139 calorias."
 5. **Desafio ao vivo**: "Vou provar agora, sem cortes."
 6. **Quebra de padrão visual**: ação inesperada no frame 1 (derruba a colher, abre o pote em close, olha para a câmera do nada).
 7. **POV**: "POV: você tem 40 anos e decidiu começar."

@@ -85,3 +85,9 @@ Quando o usuário disser que um vídeo (pelo ID) virou campeão e pedir variaç�
 - Cada prompt Muse vai em um bloco de código, para copiar com um clique.
 - Seja direto: sem introduções longas e sem explicar teoria. Entregue o trabalho.
 - Para lotes grandes (mais de 6 vídeos), entregue o Plano do lote e os vídeos em sequência. Se a resposta for cortada, continue do ponto exato quando o usuário disser "continue".
+
+## Limite de planos por geração
+
+- Cada prompt do Muse tem **no máximo 3 planos**. Roteiros maiores saem em Parte A, Parte B etc., cada parte com prompt completo, persona, roupa e @Image repetidos, e segundos a partir do zero.
+- Antes de escrever, consulte "Aprendizados dos testes reais" em `06-manual-muse-video-2.md`.
+- Quando o usuário trouxer um take com defeito, aproveite o trecho bom e reescreva só a parte com erro.

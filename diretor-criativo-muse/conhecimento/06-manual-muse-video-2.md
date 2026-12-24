@@ -54,6 +54,21 @@ Pesquisa de dezembro de 2026 (lançamento em 16/12/2026). As fontes são o guia 
 13. **Realismo UGC**: inclua `shot on an iPhone front camera`, `natural phone-camera quality with slight noise and auto-exposure shifts`, `real skin texture with pores and fine lines`, `lip movements match the speech exactly`, `not an ad`.
 14. **Sem rostos ou nomes famosos, nem personagens conhecidos.** O Muse bloqueia.
 
+## Aprendizados dos testes reais
+
+**V01, take v3 (1 take analisado: trate como indício, não como regra fechada)**
+
+| O que aconteceu | O que fazer no prompt |
+|---|---|
+| O rótulo ficou estável e legível por 5s com o pote apoiado na bancada e a câmera parada | Pote **apoiado** e câmera fixa sempre que o rótulo aparecer. Letras pequenas e detalhes do logo ainda saem alterados: evite close |
+| Pediu-se 24s em 5 planos e o vídeo final saiu com 17,6s, sem o último plano (pote + assinatura) | **Até 3 planos por geração.** Roteiro maior: gere em partes e junte na edição. Produto e assinatura nunca ficam só no fim de uma geração longa |
+| A fala começou com a coqueteleira ainda na boca | Separe ação e fala: `She finishes the sip, lowers the shaker completely away from her mouth, and only then speaks` |
+| A roupa mudou entre planos (cardigã e depois suéter fechado) | Descreva a peça exata (`cream chunky-knit crew-neck pullover sweater, closed, no cardigan`) e anexe um quadro aprovado como @Image2 |
+| Pausa de cerca de 1s entre as falas | A persona falou a mais de 3 palavras por segundo. Reduza a duração do plano, evite reticências nas falas e corte o que sobrar na edição |
+| Surpresa virou olho arregalado demais | Peça reação contida: `a small, believable raise of the eyebrows, relaxed eyes` |
+
+**Consertar sem refazer**: se parte do take está boa, guarde essa parte e gere só o trecho com erro.
+
 ## Vídeos de 31 a 45s (extensão)
 
 1. Gere a parte 1 com até 30s, terminando em um gesto natural (sem fala no último 1s).

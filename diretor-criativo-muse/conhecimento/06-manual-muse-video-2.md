@@ -67,6 +67,9 @@ Pesquisa de dezembro de 2026 (lançamento em 16/12/2026). As fontes são o guia 
 | Pausa de cerca de 1s entre as falas | A persona falou a mais de 3 palavras por segundo. Reduza a duração do plano, evite reticências nas falas e corte o que sobrar na edição |
 | Surpresa virou olho arregalado demais | Peça reação contida: `a small, believable raise of the eyebrows, relaxed eyes` |
 
+| **Parte B:** a última palavra ("sal") foi cortada na troca de cena, pela segunda vez | Fala com ação antes (gole): no máximo 6 palavras em 5s. Termine com `She finishes the sentence, closes her mouth and holds still for one second before the cut` |
+| **Parte B:** o Muse inventou um texto de sabor no rótulo | Anexe a foto do **mesmo sabor** citado no roteiro. Sem essa foto, não cite o sabor na fala nem na tela |
+
 **Consertar sem refazer**: se parte do take está boa, guarde essa parte e gere só o trecho com erro.
 
 ## Vídeos de 31 a 45s (extensão)

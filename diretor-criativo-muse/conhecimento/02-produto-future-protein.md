@@ -146,6 +146,8 @@ Argumentos permitidos, nesta ordem de força:
 | `image1b-produto-fundo-preto.jpg` | @Image1 alternativo para o Cinematográfico ou cenas escuras |
 | `produto-close-rotulo.jpg` | Referência extra do rótulo (anexe como imagem adicional quando o rótulo aparecer de perto) |
 
+`packshot-oficial.jpg` (imagem do site, Cacau e Avelã) é a melhor @Image1, por mostrar o pote inteiro e nítido. `cartela-primeiracompra.png` é a cartela final pronta (1080×1920).
+
 `persona-juliana.jpg` (quadro gerado pelo Muse, pessoa de IA) é a @Image2 da Juliana.
 
 Pasta original (fotos de creators): https://drive.google.com/drive/folders/129T9mDdgyeX7AA4TlwPukR0ZPqfUFAdr. **Os rostos das creators são de pessoas reais: nunca use essas fotos como referência de persona.**
